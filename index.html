@@ -2,18 +2,21 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf9f4">
+<meta name="description" content="Turnerious 浮生半日，玩一局棋，听一场雨，享受一点闲暇。">
 <meta name="robots" content="noindex,nofollow">
-<title>turnerious.xyz</title>
-<link rel="icon" href="data:,">
-<style>
-:root{--paper:#f7f6f1;--ink:#182723;--accent:#167762}
-@media(prefers-color-scheme:dark){:root{--paper:#101b19;--ink:#f5f5ea;--accent:#6ce1b9}}
-body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:var(--paper);color:var(--ink)}
-h1{margin:0;font:500 clamp(2rem,11vw,7rem)/1.2 Georgia,serif;letter-spacing:-.055em}
-span{color:var(--accent);font-style:italic}
-</style>
+<title>Turnerious · 浮生半日</title>
+<link rel="icon" href="seal.svg">
+<link rel="preload" href="ink.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="leisure.css">
+<script src="leisure.js" defer></script>
 </head>
-<body><main><h1>turnerious<span>.xyz</span></h1></main></body>
+<body>
+<header></header>
+<main id="main" tabindex="-1"><noscript>请在浏览器中启用 JavaScript 以玩游戏和使用工具。</noscript></main>
+<footer></footer>
+<dialog id="search" aria-label="搜索全站"></dialog>
+<div id="toast" role="status"></div>
+</body>
 </html>
